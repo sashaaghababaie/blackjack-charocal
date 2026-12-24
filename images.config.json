@@ -1,0 +1,7 @@
+{
+  "hero": { "name": "header-image", "width": 1600, "height": 1187, "widths": [640, 960, 1280, 1600] },
+  "about": { "name": "section2-image", "width": 971, "height": 1200, "widths": [480, 720, 971] },
+  "packaging": { "name": "section3-image", "width": 1600, "height": 1354, "widths": [640, 960, 1280, 1600] },
+  "jack": { "name": "jack", "width": 917, "height": 943, "widths": [160, 320, 480] },
+  "logo": { "name": "logo-with-text", "width": 600, "height": 312, "widths": [150, 300, 450, 600] }
+}
