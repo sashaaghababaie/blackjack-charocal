@@ -29,8 +29,21 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The site is a static export written to `out/`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Command                  | Use for                                 | Path prefix           |
+| ------------------------ | --------------------------------------- | --------------------- |
+| `pnpm build:github`      | GitHub Pages with a custom domain       | none                  |
+| `pnpm build:github-repo` | `<user>.github.io/blackjack-charocal/`  | `/blackjack-charocal` |
+| `pnpm build:cpanel`      | cPanel (also the default, `pnpm build`) | none                  |
+
+Prefixes live in `deploy.config.json`.
+
+`pnpm deploy:github` builds and pushes `out/` to the `gh-pages` branch (`pnpm deploy:github-repo` for the preview URL).
+Set **Settings → Pages → Source** to **Deploy from a branch → `gh-pages` / root** once.
+
+For a custom domain, put the domain alone in `public/CNAME`. Otherwise each deploy removes the domain from the Pages settings.
+
+For cPanel, upload the contents of `out/`, including hidden files, to `public_html`.

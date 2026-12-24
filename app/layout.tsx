@@ -3,6 +3,7 @@ import { Libre_Baskerville, Vazirmatn } from "next/font/google";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import ScrollState from "@/components/ScrollState";
+import { pageMetadata } from "@/metadata";
 import { siteConfig } from "@/site.config";
 import "./globals.css";
 
@@ -18,8 +19,10 @@ const baskerville = Libre_Baskerville({
 });
 
 export const metadata: Metadata = {
-  title: siteConfig.title,
-  description: siteConfig.description,
+  metadataBase: new URL(siteConfig.url),
+  ...pageMetadata(siteConfig.title, "/"),
+  // Keeps every page out of search results. Remove to allow indexing.
+  robots: { index: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

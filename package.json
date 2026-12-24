@@ -5,6 +5,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "node scripts/generate-images.mjs && next build",
+    "build:cpanel": "DEPLOY_TARGET=cpanel pnpm run build",
+    "build:github": "DEPLOY_TARGET=github pnpm run build",
+    "build:github-repo": "DEPLOY_TARGET=github-repo pnpm run build",
+    "deploy:github": "pnpm run build:github && gh-pages -d out --nojekyll",
+    "deploy:github-repo": "pnpm run build:github-repo && gh-pages -d out --nojekyll",
     "start": "next start",
     "lint": "eslint",
     "images": "node scripts/generate-images.mjs"
@@ -21,6 +26,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "gh-pages": "^6.3.0",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.3",
     "typescript": "^5"

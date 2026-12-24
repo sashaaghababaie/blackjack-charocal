@@ -12,7 +12,7 @@ type Props = {
 
 export default function ResponsiveImage({ image, alt, sizes, className, priority }: Props) {
   const { name, width, height, widths } = images[image];
-  const url = (w: number) => `/images/${name}-${w}.webp`;
+  const url = (w: number) => `${process.env.NEXT_PUBLIC_BASE_PATH}/images/${name}-${w}.webp`;
 
   return (
     // next/image cannot optimise in a static export, so srcset is written by hand.

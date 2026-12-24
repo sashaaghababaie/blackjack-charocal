@@ -1,5 +1,7 @@
 // Edit contact details, social URLs and navigation here.
 export const siteConfig = {
+  // Production origin, used to build absolute URLs for social previews.
+  url: "https://blackjackcoal.com",
   name: "BLACK JACK",
   tagline: "Premium Coconut Charcoal",
   title: "بلک جک | زغال نارگیل ممتاز",
@@ -9,7 +11,7 @@ export const siteConfig = {
     address: "تهران، ورامین، شهرک صنعتی",
     phone: "0912 - 839 07 82",
     phoneHref: "tel:+989128390782",
-    email: "Info@blackjack.com",
+    email: "Info@blackjackcoal.com",
   },
 
   // TODO: replace "#" with the real profile URLs.

@@ -14,8 +14,3 @@ for (const { name, widths } of Object.values(images)) {
       .toFile(`public/images/${name}-${width}.webp`);
   }
 }
-
-await sharp("public/logo.webp")
-  .resize({ width: 256, height: 256, fit: "contain", background: "#0000" })
-  .png()
-  .toFile("app/icon.png");

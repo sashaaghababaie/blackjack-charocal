@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/metadata";
 
-export const metadata: Metadata = {
-  title: "مقالات | بلک جک",
-};
+export const metadata: Metadata = pageMetadata("مقالات | بلک جک", "/blog/");
 
 export default function Blog() {
   return (
